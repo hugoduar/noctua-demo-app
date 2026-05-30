@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/__init__.py
+src/app.py
+src/noctua_demo_app.egg-info/PKG-INFO
+src/noctua_demo_app.egg-info/SOURCES.txt
+src/noctua_demo_app.egg-info/dependency_links.txt
+src/noctua_demo_app.egg-info/requires.txt
+src/noctua_demo_app.egg-info/top_level.txt
+tests/test_app.py
