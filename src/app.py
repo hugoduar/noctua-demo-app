@@ -6,3 +6,8 @@ app = FastAPI()
 @app.get("/")
 def root():
     return {"app": "noctua-demo"}
+
+
+@app.get("/healthz")
+def healthz():
+    return {"ok": True}
