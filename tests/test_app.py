@@ -6,3 +6,10 @@ def test_root():
     c = TestClient(app)
     r = c.get("/")
     assert r.status_code == 200
+
+
+def test_health():
+    c = TestClient(app)
+    r = c.get("/health")
+    assert r.status_code == 200
+    assert r.json() == {"status": "ok"}
